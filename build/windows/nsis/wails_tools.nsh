@@ -8,7 +8,7 @@
     !define INFO_PROJECTNAME "stayup"
 !endif
 !ifndef INFO_COMPANYNAME
-    !define INFO_COMPANYNAME "yearnfar"
+    !define INFO_COMPANYNAME "51open.net"
 !endif
 !ifndef INFO_PRODUCTNAME
     !define INFO_PRODUCTNAME "StayUp"
@@ -17,7 +17,7 @@
     !define INFO_PRODUCTVERSION "0.1.0"
 !endif
 !ifndef INFO_COPYRIGHT
-    !define INFO_COPYRIGHT "© 2026 yearnfar"
+    !define INFO_COPYRIGHT "© 2026 51open.net"
 !endif
 !ifndef PRODUCT_EXECUTABLE
     !define PRODUCT_EXECUTABLE "${INFO_PROJECTNAME}.exe"

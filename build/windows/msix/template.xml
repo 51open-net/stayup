@@ -10,13 +10,13 @@
     <Installer
         Path="stayup"
         Arguments=""
-        InstallLocation="C:\Program Files\yearnfar\StayUp">
+        InstallLocation="C:\Program Files\51open.net\StayUp">
     </Installer>
     <PackageInformation
         PackageName="StayUp"
         PackageDisplayName="StayUp"
-        PublisherName="CN=yearnfar"
-        PublisherDisplayName="yearnfar"
+        PublisherName="CN=51open.net"
+        PublisherDisplayName="51open.net"
         Version="0.1.0.0"
         PackageDescription="Keep your computer awake">
         <Capabilities>
@@ -25,7 +25,7 @@
         </Capabilities>
         <Applications>
             <Application
-                Id="com.yearnfar.stayup"
+                Id="net.51open.stayup"
                 Description="Keep your computer awake"
                 DisplayName="StayUp"
                 ExecutableName="stayup"
@@ -42,7 +42,7 @@
         <Properties>
             <Framework>false</Framework>
             <DisplayName>StayUp</DisplayName>
-            <PublisherDisplayName>yearnfar</PublisherDisplayName>
+            <PublisherDisplayName>51open.net</PublisherDisplayName>
             <Description>Keep your computer awake</Description>
             <Logo>Assets\AppIcon.png</Logo>
         </Properties>

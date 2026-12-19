@@ -11,7 +11,7 @@ section: "default"
 priority: "extra"
 maintainer: ${GIT_COMMITTER_NAME} <${GIT_COMMITTER_EMAIL}>
 description: "Keep your computer awake"
-vendor: "yearnfar"
+vendor: "51open.net"
 homepage: "https://wails.io"
 license: "MIT"
 release: "1"

@@ -5,11 +5,11 @@ version: '3'
 
 # This information is used to generate the build assets.
 info:
-  companyName: "yearnfar" # The name of the company
+  companyName: "51open.net" # The name of the company
   productName: "StayUp" # The name of the application
-  productIdentifier: "com.yearnfar.stayup" # The unique product identifier
+  productIdentifier: "net.51open.stayup" # The unique product identifier
   description: "Keep your computer awake" # The application description
-  copyright: "(c) 2026, yearnfar" # Copyright text
+  copyright: "(c) 2026, 51open.net" # Copyright text
   comments: "Keep your computer awake" # Comments
   version: "0.1.0" # The application version
   # cfBundleIconName: "appicon" # The macOS icon name in Assets.car icon bundles (optional)
